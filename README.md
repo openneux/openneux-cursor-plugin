@@ -1,5 +1,7 @@
 # OpenNeux for Cursor
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-openneux-openneux-cursor-plugin-d9018731/badge.svg)](https://www.tensorblock.co/mcp/servers/github-openneux-openneux-cursor-plugin-d9018731)
+
 Search the OpenNeux library from inside Cursor, without opening ten browser tabs.
 
 OpenNeux is one library for the assets builders usually hunt across many sites:
